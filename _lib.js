@@ -15,7 +15,7 @@ async function redis(cmd) {
   return j.result;
 }
 
-const secret = () => process.env.SESSION_SECRET || '';
+const secret = () => process.env.SESSION_SECRET || 'oc1dvhub-kunci-rahasia-ganti-dengan-teks-acak-panjang-2026';
 
 function sign(payload, ttlMs) {
   const s = secret();
